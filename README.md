@@ -1,3 +1,5 @@
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="56" height="56" alt="Norulab"></a>
+
 # Norulab • VeryFit watchfaces
 
 Five designs, each built separately for **IDW13 (240 × 284)** and **TOOBUR IDW20 (320 × 385)**. Includes 24-hour time and a day-month date. The artwork is static.
@@ -29,3 +31,7 @@ Use Python 3, Pillow, a recent Clang C/C++ toolchain and the following pinned ch
 Run `TOOLS=/path/to/common/directory sh build.sh`. The build wrapper initializes CloudDialMake's reserved RAW header bytes in a temporary build copy. The verifier decodes all 24 images in each IWF, compares both JSON layouts and checks five renders against independent compositions, including midnight, New Year and leap day. All ten projects recompiled byte-for-byte in the release build.
 
 Original Norulab code and artwork are released under MIT. External tools retain their own licences. [More designs](https://norulab.com/en/watch-faces/).
+
+## More from Norulab
+
+[Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a rectangular watch display](https://norulab.com/en/watch-faces/#watch-face-licensing).
