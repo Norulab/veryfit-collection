@@ -6,6 +6,8 @@ Five designs, each built separately for **IDW13 (240 × 284)** and **TOOBUR IDW2
 
 ![Top row IDW13, bottom row IDW20](preview.png)
 
+[Choose your VeryFit model](https://norulab.com/en/watch-faces/#atelier-veryfit) · [Français](https://norulab.com/fr/cadrans/#atelier-veryfit) · [Español](https://norulab.com/es/esferas/#atelier-veryfit) · [Català](https://norulab.com/ca/esferes/#atelier-veryfit)
+
 ## Download
 
 The [release](https://github.com/Norulab/veryfit-collection/releases/tag/v1.0.0) provides an IWF and editable project ZIP for each combination. Check the exact model before transferring. These are hardware previews, tested in software only. They are watchfaces, not firmware.
