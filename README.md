@@ -2,6 +2,8 @@
 
 # Norulab • VeryFit watchfaces
 
+[简体中文安装指南](README.zh-CN.md)
+
 Five designs, each built separately for **IDW13 (240 × 284)** and **TOOBUR IDW20 (320 × 385)**. Includes 24-hour time and a day-month date. The artwork is static.
 
 ![Top row IDW13, bottom row IDW20](preview.png)
@@ -21,6 +23,8 @@ The [release](https://github.com/Norulab/veryfit-collection/releases/tag/v1.0.0)
 | Ligne de fuite | [IWF](https://github.com/Norulab/veryfit-collection/releases/download/v1.0.0/ligne-de-fuite-IDW13.iwf) · [Project](https://github.com/Norulab/veryfit-collection/releases/download/v1.0.0/ligne-de-fuite-IDW13-project.zip) | [IWF](https://github.com/Norulab/veryfit-collection/releases/download/v1.0.0/ligne-de-fuite-IDW20.iwf) · [Project](https://github.com/Norulab/veryfit-collection/releases/download/v1.0.0/ligne-de-fuite-IDW20-project.zip) |
 
 Open an extracted project in Cloud Dial Studio to inspect it. For IDW20, use VeryLoad on a Bluetooth-enabled computer. Scan for your watch, connect, browse to the matching IDW20 IWF and upload. Keep the original file name. An equivalent physical transfer path for IDW13 is unverified.
+
+More designs · Rivage Crique Azur for [IDW13](https://norulab.com/en/watch-faces/#rivage-veryfit-idw13) and [TOOBUR IDW20](https://norulab.com/en/watch-faces/#rivage-veryfit-idw20).
 
 ## Reproduce
 
