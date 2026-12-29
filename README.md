@@ -42,7 +42,7 @@ Original Norulab code and artwork are released under MIT. External tools retain 
 
 [Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a rectangular watch display](https://norulab.com/en/watch-faces/#watch-face-licensing).
 
-**Free Garmin editions** · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
+**Free Garmin editions** · [Quai 08](https://norulab.com/en/watch-faces/garmin-collection/quai-08/) · [Balise](https://norulab.com/en/watch-faces/garmin-collection/balise/) · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
 
 [Compare ten paid Garmin designs and see prices for France and Spain](https://norulab.com/en/watch-faces/#atelier-garmin) · [Check compatibility by watch model](https://norulab.com/en/watch-faces/garmin-collection/#finder)
 
