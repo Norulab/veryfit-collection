@@ -29,3 +29,9 @@ Norulab 为 **IDW13（240 × 284）** 和 **TOOBUR IDW20（320 × 385）** 分�
 Rivage · Crique Azur 的免费预览版：[IDW13](https://norulab.com/en/watch-faces/#rivage-veryfit-idw13) · [TOOBUR IDW20](https://norulab.com/en/watch-faces/#rivage-veryfit-idw20)
 
 [构建与许可说明（英文）](README.md#reproduce)
+
+## Garmin 和 Wear OS 版本
+
+Garmin 免费表盘：[Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
+
+[查看十款 Garmin 付费表盘的价格](https://norulab.com/en/watch-faces/#atelier-garmin) · [按 Garmin 手表型号筛选](https://norulab.com/en/watch-faces/garmin-collection/#finder) · [Wear OS 版 Papier](https://norulab.com/en/watch-faces/papier-wear-os/)
