@@ -26,4 +26,8 @@ Tria el model exacte. Descomprimeix el ZIP per obrir el projecte a Cloud Dial St
 
 [Guia VeryFit](https://norulab.com/ca/esferes/#atelier-veryfit) · [Col·lecció Garmin](https://norulab.com/ca/esferes/#atelier-garmin) · [Encarregar una esfera](https://norulab.com/ca/esferes/#watch-face-licensing)
 
+**Les mateixes esferes gratuïtes a Garmin**
+
+[Quai 08](https://norulab.com/ca/esferes/colleccio-garmin/quai-08/) · [Balise](https://norulab.com/ca/esferes/colleccio-garmin/balise/) · [Magnétique](https://norulab.com/ca/esferes/colleccio-garmin/magnetique/) · [Motel 59](https://norulab.com/ca/esferes/colleccio-garmin/motel-59/) · [Ligne de fuite](https://norulab.com/ca/esferes/colleccio-garmin/ligne-de-fuite/)
+
 [English](README.md) · [简体中文](README.zh-CN.md)
