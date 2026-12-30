@@ -2,7 +2,7 @@
 
 # Norulab • VeryFit watchfaces
 
-[简体中文安装指南](README.zh-CN.md)
+[简体中文安装指南](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
 
 Five designs, each built separately for **IDW13 (240 × 284)** and **TOOBUR IDW20 (320 × 385)**. Includes 24-hour time and a day-month date. The artwork is static.
 
